@@ -1,0 +1,5 @@
+node_modules
+.env
+
+# O '.gitignore' serve para adicionar as pastas que não podem subir para o GitHib na hora do Deploy,
+# seja por conter conteúdos sensíveis(portas, senhas, etc), ou por conterem arquivos muito grandes..
