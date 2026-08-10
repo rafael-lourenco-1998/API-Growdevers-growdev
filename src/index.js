@@ -62,7 +62,7 @@ app.get("/growdevers", (req, res) => {
 
         res.status(200).send({
             ok: true,
-            menssagem: "Lista de Growdevers listada com sucesso!",
+            mensagem: "Lista de Growdevers listada com sucesso!",
             dados
             // 'dados' mostra o valor contido nela, como se fosse (dados : dados).
         });
